@@ -1,0 +1,230 @@
+@use "../abstracts";
+
+.product-page {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--product-detail-bg-color);
+}
+
+.product-container {
+    margin: 30px 0;
+}
+
+.product-info-content {
+    border-radius: 20px;
+    background: var(--product-info-content-bg);
+}
+
+.product__preview {
+    @include abstracts.screen(lg) {
+        display: flex;
+        flex-direction: row-reverse;
+    }
+
+    &-list {
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+        padding: 20px;
+
+        @include abstracts.screen(lg) {
+            flex: 1;
+        }
+    }
+
+    &-item {
+        position: relative;
+        padding-top: 92%;
+        width: 100%;
+        flex-shrink: 0;
+    }
+
+    &-img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        object-fit: contain;
+    }
+
+    &-thumbs {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        gap: 15px;
+
+        @include abstracts.screen(lg) {
+            flex-direction: column;
+            padding-left: 30px;
+        }
+
+        @include abstracts.screen(md) {
+            display: none;
+        }
+    }
+
+    &-thumb-img {
+        width: 54px;
+        height: 54px;
+        object-fit: contain;
+        border: 1.5px solid #8d6565;
+        border-radius: 10px;
+        opacity: 0.7;
+        cursor: pointer;
+
+        &:hover {
+            opacity: 1;
+        }
+
+        &--current {
+            border: 1.5px solid #cd1414;
+        }
+    }
+}
+
+.product__info {
+    border-radius: 20px;
+    background: var(--product-detail-info-bg);
+    padding: 60px;
+
+    &-tag {
+        background-color: var(--product-info-tag-bg);
+    }
+
+    @include abstracts.screen(xxl) {
+        padding: 30px;
+    }
+
+    &-heading {
+        font-size: 2.7rem;
+        font-weight: 500;
+        line-height: 138.462%;
+    }
+
+    &-label {
+        margin-top: 30px;
+    }
+
+    &-property {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-top: 30px;
+
+        &-title {
+            font-size: 1.8rem;
+            font-weight: 500;
+            line-height: 144.444%;
+        }
+
+        &-icon {
+            align-self: flex-start;
+        }
+
+        &-desc {
+            margin-top: 4px;
+        }
+    }
+
+    &-card {
+        margin-top: 30px;
+        padding: 20px;
+        border-radius: 6px;
+        border: 1px solid #b9babe;
+    }
+
+    &-price {
+        font-size: 1.6rem;
+        font-weight: 500;
+        line-height: 150%;
+        margin-right: 10px;
+    }
+
+    &-row {
+        display: flex;
+        align-items: center;
+    }
+
+    &-tax {
+        color: #67b044;
+        padding: 2px 8px;
+        font-size: 1.4rem;
+        font-weight: 500;
+        line-height: 142.857%;
+        background: linear-gradient(0deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.8) 100%), #67b044;
+    }
+
+    &-total-price {
+        padding: 20px 0;
+        font-size: 2.6rem;
+        font-weight: 500;
+        line-height: 138.462%;
+    }
+
+    &-add-to-cart {
+        flex: 1;
+    }
+
+    &-like-btn {
+        margin-left: 20px;
+        border-radius: 6px;
+        border: 1px solid #d2d1d6;
+        background: transparents;
+    }
+}
+
+.product__tab {
+    &-content {
+        display: none;
+
+        &--current {
+            display: block;
+        }
+    }
+
+    &-list {
+        display: flex;
+        align-items: center;
+        gap: 60px;
+        margin-bottom: 30px;
+
+        @include abstracts.screen(sm) {
+            gap: 25px;
+        }
+    }
+
+    &-item {
+        color: #9e9da8;
+        font-size: 2.2rem;
+        font-weight: 500;
+        line-height: 145.455%;
+        user-select: none;
+        text-decoration: underline;
+
+        @include abstracts.screen(md) {
+            font-size: 1.8rem;
+        }
+
+        @include abstracts.screen(sm) {
+            font-size: 1.5rem;
+        }
+
+        &:not(&--current) {
+            cursor: pointer;
+        }
+
+        &--current {
+            color: #1a162e;
+        }
+    }
+
+    &-sub-heading {
+        font-size: 2.4rem;
+        font-weight: 700;
+        line-height: 141.667%;
+        margin-bottom: 30px;
+    }
+}

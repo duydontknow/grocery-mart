@@ -1,0 +1,210 @@
+@use "../abstracts";
+
+.form {
+    overflow: hidden;
+    &:has(:invalid) &__submit-btn {
+        opacity: 0.5;
+        pointer-events: none;
+    }
+
+    &__row {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        width: 100%;
+
+        @include abstracts.screen(md) {
+            display: block;
+        }
+    }
+
+    &__group {
+        margin-top: 30px;
+        flex: 1;
+        min-width: 0;
+
+        &--inline {
+            display: flex;
+        }
+
+        &--css {
+            align-items: center;
+            justify-content: space-between;
+        }
+    }
+
+    &__error {
+        text-align: left;
+        color: rgb(202, 104, 104);
+        font-size: 1.4rem;
+        font-weight: 500;
+        margin-top: 10px;
+        display: none;
+    }
+
+    &__group:has(:invalid):has(&__input:not(:placeholder-shown)) {
+        .form__text-input {
+            border-color: red;
+            background: rgba($color: rgb(231, 137, 137), $alpha: 0.1);
+        }
+
+        .form__error,
+        .form__input-icon-error {
+            display: block;
+        }
+
+        .form__input-icon {
+            display: none;
+        }
+    }
+
+    &__checkbox {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+
+        &-input {
+            color: #9e9da8;
+            width: 18.5px;
+            height: 18.5px;
+        }
+
+        &-label {
+            color: #9e9da8;
+            font-size: 1.5rem;
+            font-weight: 500;
+            line-height: 146.667%;
+            user-select: none;
+
+            @include abstracts.screen(md) {
+                font-size: 1.4rem;
+            }
+        }
+    }
+
+    &__text-input {
+        display: flex;
+        align-items: center;
+        border-radius: 10px;
+        border: 1px solid #d2d1d6;
+        height: 50px;
+        padding: 12px;
+
+        &:focus-within {
+            border-color: var(--form-color-border);
+        }
+
+        @include abstracts.screen(md) {
+            height: 48px;
+        }
+    }
+
+    &__input {
+        flex: 1;
+        height: 100%;
+        font-size: 1.8rem;
+        font-weight: 500;
+        line-height: 144.444%;
+
+        &::placeholder {
+            color: #d2d1d6;
+        }
+
+        &-icon-error {
+            width: 24px;
+        }
+
+        @include abstracts.screen(md) {
+            font-size: 1.6rem;
+        }
+    }
+
+    &__input-icon-error {
+        animation: shake 0.3s;
+        display: none;
+    }
+
+    &__label {
+        display: block;
+        font-size: 1.8rem;
+        font-weight: 500;
+        line-height: 145.455%;
+
+        &--small {
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+            line-height: 142.857%;
+        }
+
+        &-tag {
+            font-size: 2rem;
+            font-weight: 500;
+            display: flex;
+            text-align: right;
+            margin-bottom: 10px;
+        }
+    }
+
+    &__select-wrap {
+        border-radius: 6px;
+        border: 1px solid #d2d1d6;
+    }
+
+    &__select-wrap {
+        display: flex;
+        align-items: center;
+        height: 45px;
+    }
+
+    &__select {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        padding: 0 14px;
+        min-width: var(--width, 108px);
+        height: calc(100% - 10px);
+
+        font-size: 1.4rem;
+        font-weight: 500;
+        line-height: 142.857%;
+
+        cursor: pointer;
+
+        @include abstracts.screen(xl) {
+            flex: 1;
+        }
+    }
+
+    &__select + &__select {
+        border-left: 1px solid #d2d1d6;
+    }
+
+    &__tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 20px;
+
+        @include abstracts.screen(sm) {
+            gap: 10px;
+        }
+    }
+
+    &__tag {
+        padding: 6px 12px;
+        border-radius: 6px;
+
+        color: #9e9da8;
+        background: var(--form-tag-bg);
+
+        font-size: 1.4rem;
+        font-weight: 500;
+        line-height: 142.857%;
+
+        transition: color 0.2s;
+
+        &:hover {
+            color: var(--text-color);
+        }
+    }
+}

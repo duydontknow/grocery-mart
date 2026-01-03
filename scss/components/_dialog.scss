@@ -1,0 +1,45 @@
+%fill-screen {
+    position: fixed;
+    inset: 0;
+}
+
+.dialog {
+    @extend %fill-screen;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 99;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.5s;
+
+    &.show {
+        opacity: 1;
+        visibility: inherit;
+    }
+
+    &__overlay {
+        @extend %fill-screen;
+        background-color: var(--dialog-overlay-bg);
+    }
+
+    &__content {
+        font-size: 3rem;
+        font-weight: 600;
+        min-width: 300px;
+        position: relative;
+        z-index: 1;
+        background-color: var(--dialog-bg);
+        padding: 30px;
+        border-radius: 10px;
+        text-align: center;
+    }
+
+    &--large &__content {
+        width: min(800px, 100% - 60px);
+    }
+
+    &__bottom {
+        margin-top: 20px;
+    }
+}

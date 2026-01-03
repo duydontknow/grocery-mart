@@ -1,0 +1,76 @@
+.payment-card {
+    color: #fff;
+    padding: 20px 34px 20px 20px;
+    position: relative;
+    border-radius: 10px;
+    background: var(--payment-card-bg);
+    z-index: 0;
+    overflow: hidden;
+    user-select: none;
+    pointer-events: none;
+
+    &__img {
+        position: absolute;
+        right: 0;
+        top: 0;
+        z-index: -1;
+    }
+
+    &__top {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin-bottom: 37px;
+    }
+
+    &__type {
+        font-size: 1.4rem;
+        font-weight: 500;
+        line-height: 142.857%;
+    }
+
+    &__number {
+        font-size: 1.8rem;
+        font-weight: 500;
+        line-height: 144.444%;
+        margin-bottom: 20px;
+    }
+
+    &__bottom {
+        display: flex;
+        align-items: center;
+        font-size: 1.3rem;
+        font-weight: 500;
+        line-height: 140%;
+    }
+
+    &__flex {
+        margin-left: 40px;
+        margin-right: auto;
+    }
+}
+
+.new-card {
+    min-height: 170px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    border-radius: 10px;
+    border: 1px dashed #d2d1d6;
+
+    &__wrap {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        justify-content: end;
+        margin-top: 30px;
+    }
+
+    &__cancel-btn {
+        font-size: 1.6rem;
+        font-weight: 500;
+        line-height: 150%;
+    }
+}

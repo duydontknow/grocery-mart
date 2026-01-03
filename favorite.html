@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Favorite | Grocery Mart</title>
+
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" href="./assets/favicon/favicon-96x96.png" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.svg" />
+        <link rel="shortcut icon" href="./assets/favicon/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png" />
+        <meta name="apple-mobile-web-app-title" content="MyWebSite" />
+        <link rel="manifest" href="./assets/favicon/site.webmanifest" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="./assets/fonts/stylesheet.css" />
+
+        <!-- Styles -->
+        <link rel="stylesheet" href="./assets/css/main.css" />
+
+        <!-- Scripts -->
+        <script src="./assets/js/scripts.js"></script>
+    </head>
+    <body>
+        <!-- Header -->
+        <header id="header" class="header"></header>
+        <script>
+            load("#header", "/templates/header-logined.html");
+        </script>
+
+        <!-- Checkout detail -->
+        <main class="checkout-page">
+            <div class="container">
+                <!-- Search bar -->
+                <div class="checkout-container">
+                    <div class="search__bar d-none d-md-flex">
+                        <input type="text" name="" id="" placeholder="Search for item" class="search__bar-input" />
+                        <button class="search__bar-search-button">
+                            <img src="./assets/icons/search.svg" alt="" class="search__bar-icon" />
+                        </button>
+                    </div>
+                </div>
+                <!-- Breadcrumb -->
+                <div class="checkout-container">
+                    <ul class="breadcrumb breadcrumb-checkout">
+                        <li class="breadcrumb__item">
+                            <a href="./index-logined.html" class="breadcrumb__link">Home</a>
+                            <img src="./assets/icons/arrow-right.svg" alt="" class="breadcrumb__icon" />
+                        </li>
+
+                        <li class="breadcrumb__item">
+                            <a href="#!" class="breadcrumb__link breadcrumb__link--current">Favorite</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Checkout content -->
+                <div class="checkout-container">
+                    <div class="row gy-xl-3">
+                        <div class="col-12">
+                            <div class="cart-info">
+                                <h2 class="cart-info__heading">Favourite List</h2>
+                                <p class="cart-info__desc">3 items</p>
+                                <div class="cart-info__check-all">
+                                    <label class="address-card__checkbox">
+                                        <input type="checkbox" name="" class="address-card__checkbox-input" />
+                                    </label>
+                                </div>
+                                <div class="cart-info__list">
+                                    <!-- Cart item 1 -->
+                                    <article class="cart-item">
+                                        <div class="cart-info__check-all">
+                                            <label class="address-card__checkbox">
+                                                <input type="checkbox" name="" class="address-card__checkbox-input" />
+                                            </label>
+                                        </div>
+                                        <a href="./product-detail.html">
+                                            <img
+                                                src="./assets/images/product/item1.png"
+                                                alt=""
+                                                class="cart-item__thumb"
+                                            />
+                                        </a>
+
+                                        <div class="cart-item__content">
+                                            <div class="cart-item__content-left">
+                                                <h3 class="cart-item__title">
+                                                    <a href="./product-detail.html">
+                                                        Coffee Beans - Espresso Arabica and Robusta Beans
+                                                    </a>
+                                                </h3>
+                                                <div class="cart-item__price-wrap">
+                                                    $47.00 | <span class="cart-item__status">In Stock</span>
+                                                </div>
+                                                <div class="cart-item__choice cart-item__choice--md-block">
+                                                    <div class="cart-item__input">
+                                                        LavAzza
+                                                        <img
+                                                            src="./assets/icons/arrow-down-2.svg"
+                                                            alt=""
+                                                            class="icon"
+                                                        />
+                                                    </div>
+                                                    <div class="cart-item__row">
+                                                        <div class="cart-item__input">
+                                                            <button class="cart-item__btn">
+                                                                <img
+                                                                    src="./assets/icons/minus.svg"
+                                                                    alt=""
+                                                                    class="icon"
+                                                                />
+                                                            </button>
+                                                            <span>1</span>
+                                                            <button class="cart-item__btn">
+                                                                <img
+                                                                    src="./assets/icons/plus.svg"
+                                                                    alt=""
+                                                                    class="icon"
+                                                                />
+                                                            </button>
+                                                        </div>
+                                                        <div class="cart-item__right-input">
+                                                            <button class="cart-item__btn">
+                                                                <img src="./assets/icons/heart-2.svg" alt="" />
+                                                                Save
+                                                            </button>
+                                                            <button
+                                                                class="cart-item__btn js-toggle"
+                                                                toggle-target="#delete-confirm"
+                                                            >
+                                                                <img src="./assets/icons/bin.svg" alt="" />
+                                                                Delete
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="cart-item__content-right">
+                                                <div class="cart-item__total-price">$47.00</div>
+                                                <button class="btn cart-item__mt btn--primary btn--rounded">
+                                                    Check Out
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </article>
+                                    <!-- Cart item 2 -->
+                                    <article class="cart-item">
+                                        <div class="cart-info__check-all">
+                                            <label class="address-card__checkbox">
+                                                <input
+                                                    type="checkbox"
+                                                    name=""
+                                                    class="address-card__checkbox-input"
+                                                    checked
+                                                />
+                                            </label>
+                                        </div>
+                                        <a href="./product-detail.html">
+                                            <img
+                                                src="./assets/images/product/item2.png"
+                                                alt=""
+                                                class="cart-item__thumb"
+                                            />
+                                        </a>
+
+                                        <div class="cart-item__content">
+                                            <div class="cart-item__content-left">
+                                                <h3 class="cart-item__title">
+                                                    <a href="./product-detail.html">
+                                                        Lavazza Coffee Blends - Try the Italian Espresso
+                                                    </a>
+                                                </h3>
+                                                <div class="cart-item__price-wrap">
+                                                    $53.00 | <span class="cart-item__status">In Stock</span>
+                                                </div>
+                                                <div class="cart-item__choice cart-item__choice--md-block">
+                                                    <div class="cart-item__input">
+                                                        LavAzza
+                                                        <img
+                                                            src="./assets/icons/arrow-down-2.svg"
+                                                            alt=""
+                                                            class="icon"
+                                                        />
+                                                    </div>
+                                                    <div class="cart-item__row">
+                                                        <div class="cart-item__input">
+                                                            <button class="cart-item__btn">
+                                                                <img
+                                                                    src="./assets/icons/minus.svg"
+                                                                    alt=""
+                                                                    class="icon"
+                                                                />
+                                                            </button>
+                                                            <span>2</span>
+                                                            <button class="cart-item__btn">
+                                                                <img
+                                                                    src="./assets/icons/plus.svg"
+                                                                    alt=""
+                                                                    class="icon"
+                                                                />
+                                                            </button>
+                                                        </div>
+                                                        <div class="cart-item__right-input">
+                                                            <button class="cart-item__btn">
+                                                                <img src="./assets/icons/heart-2.svg" alt="" />
+                                                                Save
+                                                            </button>
+                                                            <button
+                                                                class="cart-item__btn js-toggle"
+                                                                toggle-target="#delete-confirm"
+                                                            >
+                                                                <img src="./assets/icons/bin.svg" alt="" />
+                                                                Delete
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="cart-item__content-right">
+                                                <div class="cart-item__total-price">$106.00</div>
+                                                <button class="btn cart-item__mt btn--primary btn--rounded">
+                                                    Check Out
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </article>
+                                    <!-- Cart item 3 -->
+                                    <article class="cart-item">
+                                        <div class="cart-info__check-all">
+                                            <label class="address-card__checkbox">
+                                                <input type="checkbox" name="" class="address-card__checkbox-input" />
+                                            </label>
+                                        </div>
+                                        <a href="./product-detail.html">
+                                            <img
+                                                src="./assets/images/product/item3.png"
+                                                alt=""
+                                                class="cart-item__thumb"
+                                            />
+                                        </a>
+
+                                        <div class="cart-item__content">
+                                            <div class="cart-item__content-left">
+                                                <h3 class="cart-item__title">
+                                                    <a href="./product-detail.html">
+                                                        Qualità Oro Mountain Grown - Espresso Coffee Beans
+                                                    </a>
+                                                </h3>
+                                                <div class="cart-item__price-wrap">
+                                                    $38.65 | <span class="cart-item__status">In Stock</span>
+                                                </div>
+                                                <div class="cart-item__choice cart-item__choice--md-block">
+                                                    <div class="cart-item__input">
+                                                        LavAzza
+                                                        <img
+                                                            src="./assets/icons/arrow-down-2.svg"
+                                                            alt=""
+                                                            class="icon"
+                                                        />
+                                                    </div>
+                                                    <div class="cart-item__row">
+                                                        <div class="cart-item__input">
+                                                            <button class="cart-item__btn">
+                                                                <img
+                                                                    src="./assets/icons/minus.svg"
+                                                                    alt=""
+                                                                    class="icon"
+                                                                />
+                                                            </button>
+                                                            <span>2</span>
+                                                            <button class="cart-item__btn">
+                                                                <img
+                                                                    src="./assets/icons/plus.svg"
+                                                                    alt=""
+                                                                    class="icon"
+                                                                />
+                                                            </button>
+                                                        </div>
+                                                        <div class="cart-item__right-input">
+                                                            <button class="cart-item__btn">
+                                                                <img src="./assets/icons/heart-2.svg" alt="" />
+                                                                Save
+                                                            </button>
+                                                            <button
+                                                                class="cart-item__btn js-toggle"
+                                                                toggle-target="#delete-confirm"
+                                                            >
+                                                                <img src="./assets/icons/bin.svg" alt="" />
+                                                                Delete
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="cart-item__content-right">
+                                                <div class="cart-item__total-price">$38.65</div>
+                                                <button class="btn cart-item__mt btn--primary btn--rounded">
+                                                    Check Out
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+
+                                <div class="cart-info__bottom">
+                                    <div class="cart-info__row">
+                                        <div class="col-8">
+                                            <div class="cart-info__continue">
+                                                <a href="./shipping.html" class="cart-info__continue-link">
+                                                    <img
+                                                        class="cart-info__continue-icon icon"
+                                                        src="./assets/icons/arrow-down-2.svg"
+                                                        alt=""
+                                                    />
+                                                    Continue Shopping
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="col-4">
+                                            <button class="btn cart-info__ml btn--primary btn--rounded">
+                                                All Check Out
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <div id="delete-confirm" class="dialog hide">
+            <div class="dialog__content">
+                <div class="dialog__text">Are You Sure?</div>
+                <div class="dialog__bottom">
+                    <div class="btn btn--text js-toggle" toggle-target="#delete-confirm">Cancel</div>
+                    <div class="btn btn--primary btn--no-margin js-toggle" toggle-target="#delete-confirm">Confirm</div>
+                </div>
+            </div>
+            <div class="dialog__overlay js-toggle" toggle-target="#delete-confirm"></div>
+        </div>
+
+        <!-- Footer -->
+        <footer id="footer"></footer>
+        <script>
+            load("#footer", "/templates/footer.html");
+        </script>
+    </body>
+</html>

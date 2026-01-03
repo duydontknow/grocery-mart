@@ -1,0 +1,146 @@
+@use "../abstracts";
+
+.auth {
+    display: flex;
+    min-height: 100vh;
+    min-height: --webkit-fill-available;
+
+    &__message {
+        margin-top: 20px;
+    }
+
+    &__intro,
+    &__content {
+        flex: 1;
+        padding: 0 30px;
+    }
+
+    &__intro {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        background: var(--auth-intro-background-color);
+
+        &-img {
+            max-width: 100%;
+        }
+
+        &-desc {
+            font-size: 1.8rem;
+            font-weight: 500;
+            line-height: 144.444%;
+            text-align: center;
+            max-width: 412px;
+
+            @include abstracts.screen(md) {
+                font-size: 1.5rem;
+            }
+        }
+
+        &-logo {
+            position: absolute;
+            top: 80px;
+            left: 50%;
+            translate: -50%;
+        }
+
+        &-next {
+            position: absolute;
+            bottom: 50px;
+            left: 50%;
+            translate: -50%;
+        }
+    }
+
+    &__content {
+        background-color: var(--auth-content-bg);
+
+        @include abstracts.screen(md) {
+            &.hide {
+                translate: 100%;
+            }
+            position: fixed;
+            inset: 0;
+            z-index: 1;
+            transition: translate 0.3s;
+            overflow-y: auto;
+        }
+
+        &-inner {
+            padding: 50px 0 52px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            width: min(406px, 100%);
+            margin: 0 auto;
+        }
+    }
+
+    &__heading {
+        margin-top: 50px;
+        font-size: 3rem;
+        font-weight: 500;
+        line-height: 146.667%;
+
+        @include abstracts.screen(md) {
+            font-size: 2.2rem;
+        }
+    }
+
+    &__desc {
+        margin-top: 10px;
+        color: #9e9da8;
+        text-align: center;
+        font-size: 1.5rem;
+        font-weight: 500;
+        line-height: 146.667%;
+
+        @include abstracts.screen(md) {
+            font-size: 1.4rem;
+        }
+    }
+
+    &__form {
+        width: 100%;
+        margin-top: 30px;
+
+        &-forgot-password {
+            margin-top: 0;
+        }
+
+        @include abstracts.screen(md) {
+            margin-top: 0;
+        }
+    }
+
+    &__link {
+        color: #0071dc;
+        font-size: 1.6rem;
+        font-weight: 500;
+        line-height: 146.667%;
+
+        @include abstracts.screen(md) {
+            font-size: 1.4rem;
+        }
+    }
+
+    &__btn-group {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    &__text {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #9e9da8;
+        font-size: 1.8rem;
+        line-height: 144.444%;
+        margin-top: 108px;
+    }
+}

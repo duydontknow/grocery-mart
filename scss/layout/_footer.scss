@@ -1,0 +1,90 @@
+@use "../abstracts";
+
+.footer {
+    display: flex;
+    margin: 100px 0 20px 0;
+
+    @include abstracts.screen(lg) {
+        margin: 50px 0 20px 0;
+    }
+
+    &__row {
+        display: flex;
+        width: 100%;
+
+        @include abstracts.screen(lg) {
+            display: block;
+        }
+    }
+
+    &__desc {
+        font-size: 1.6rem;
+        width: 100%;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    &__social {
+        width: 35%;
+
+        @include abstracts.screen(lg) {
+            width: 100%;
+        }
+    }
+
+    &__social-list {
+        display: flex;
+        gap: 15px;
+    }
+
+    &__social-icon i {
+        font-size: 26px;
+    }
+
+    &__info {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 60px;
+        margin-left: auto;
+
+        @include abstracts.screen(lg) {
+            margin-top: 20px;
+        }
+
+        @include abstracts.screen(md) {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        &-heading {
+            font-size: 1.8rem;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        &-item {
+            margin-bottom: 15px;
+        }
+
+        &-link:hover {
+            text-decoration: underline;
+        }
+    }
+
+    &__separate {
+        margin: 20px 0;
+        width: 100%;
+        height: 1px;
+        background-color: #ccc;
+    }
+
+    &__copyright {
+        margin-top: 10px;
+        font-size: 1.4rem;
+        text-align: center;
+    }
+
+    &__logo {
+        display: flex;
+        gap: 10px;
+    }
+}
